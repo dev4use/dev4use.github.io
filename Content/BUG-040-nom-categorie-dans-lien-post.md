@@ -7,7 +7,6 @@ RESOLU: La liste horizontale des posts met en évidence la répétition du nom d
 - statuts : ferme_260315_(fermé, plus simple que prévu) / ouvert_260314_() / 
 - contexte : la catégorie est présente par préfixe du nom de fichier, donc si on transforme le path en label...
 
-
 ## Criticité
 
 - impact : cosmétique
@@ -19,7 +18,7 @@ RESOLU: La liste horizontale des posts met en évidence la répétition du nom d
 ## Correction
 
 - correctif : FIX-020 / retirer la catégorie du label lors de la récupération en liste
-- changement : ajouter la variable categorie et déplacer dans l'algo après l'interception de la catégorie
+- changement : ajouter la variable catégorie et déplacer dans l'algo après l'interception de la catégorie
 
 ## Analyse
 

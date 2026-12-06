@@ -2,7 +2,6 @@
 
 Pour guider le lecteur dans un site qui prend de l'ampleur, en plan de site, présenter par défaut les posts liés à la rubrique.
 
-
 ## Propositions
 
 - Statuts : enonce_20260411

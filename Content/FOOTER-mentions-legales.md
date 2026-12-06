@@ -11,7 +11,7 @@ L'hébergement est réalisé sur GithubPages.
 
 ## Coordonées de l'éditeur
 
-Comme semble l'autoriser le droit français(a), pour ne pas être importuné,
+Comme semble l'autoriser le droit français[^1], pour ne pas être importuné,
 en tant que particulier on peut se dispenser de détails.  
 L'hébergeur est censé être en mesure de divulguer tous les détails nécessaires en cas d'enquête.  
 
@@ -25,6 +25,4 @@ Disponible sur [le site Legifrance](https://www.legifrance.gouv.fr/loda/article_
     1° S'il s'agit de personnes physiques, leurs nom, prénoms, *domicile* et numéro de téléphone [...]  
     II.-Les personnes éditant à titre non professionnel un service de communication au public en ligne **peuvent ne tenir à la disposition du public, pour préserver leur anonymat, que le nom, la dénomination ou la raison sociale et l'adresse du fournisseur de services d'hébergement**, sous réserve d'avoir *communiqué à ce fournisseur* les éléments d'identification personnelle mentionnés au I du présent article.
 
-## Notes
-
-(a) les extraits mis en italiques sont un peu tendancieux à mon interprétation : pas sûr d'avoir officiellement indiqué à l'hébergeur gratuit GitHub l'adresse de mon domicile.
+[^1]: les extraits mis en italiques sont un peu tendancieux à mon interprétation : pas sûr d'avoir officiellement indiqué à l'hébergeur gratuit GitHub l'adresse de mon domicile.
