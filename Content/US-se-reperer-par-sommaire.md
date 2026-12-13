@@ -16,7 +16,7 @@ Pouvoir se répérer rapidement au sein d'un assez long contenu pour aller droit
 
 - AVEC la configuration, en tant que administrateur,
 
-    - ou JE PEUX définir le seuil de mots pour présenter automatiqument un sommaire,
+    - ou JE PEUX définir le seuil de mots pour présenter automatiquement un sommaire,
     - ou JE PEUX forcer la présentation du sommaire par rubrique d'appartenance du post.
 
 ## Notes
