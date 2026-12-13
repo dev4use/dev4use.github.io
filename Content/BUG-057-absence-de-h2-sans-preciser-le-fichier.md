@@ -1,6 +1,6 @@
 # BUG-057 signalement post sans h2 sans nom du fichier
 
-Le signalement d'erreur pour un post sans titre de niveau 2 ne précise pas le fichier.
+RESOLU Le signalement d'erreur pour un post sans titre de niveau 2 ne précise pas le fichier.
 
 ## Historique
 

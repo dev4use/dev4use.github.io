@@ -1,10 +1,10 @@
 # BUG-053 l'extrait de post supprime les tirets et slahs
 
-Tout tiret, slash et élément du même type est supprimé, ce qui donne "aije faim, estil là".
+RESOLU Tout tiret, slash et élément du même type est supprimé, ce qui donne "aije faim, estil là".
 
 ## Historique
 
-- statuts : ... / ouvert_260926_()
+- statuts : ferme_261213_("simple regex à modifier") / ouvert_260926_()
 - contexte : remplacé par rien, le script fourni un mot incorrect
 
 ## Criticité

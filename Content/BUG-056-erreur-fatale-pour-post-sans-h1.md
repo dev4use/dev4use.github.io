@@ -1,10 +1,10 @@
 # BUG-056 un post sans niveau h1 provoque une erreur fatale non explicite à la génération du site
 
-Arrêt de la génération du site sans explication utile pour une absence de titre de niveau 1 en post.
+RESOLU Arrêt de la génération du site sans explication utile pour une absence de titre de niveau 1 en post.
 
 ## Historique
 
-- statuts : / ouvert_261109_("erreur editoriale facilement évitable")
+- statuts : ferme 2612xx("date oubiée") / ouvert_261109_("erreur editoriale facilement évitable")
 - contexte : peut influer sur le scoring ou la vitesse d'interprétation de la page
 
 ## Criticité

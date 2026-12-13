@@ -1,10 +1,10 @@
 # BUG-045 les posts n'ont pas de date
 
-Visualiser un billet seul et noter l'absence de date.
+RESOLU Visualiser un billet seul et noter l'absence de date.
 
 ## Historique
 
-- statuts : ouvert_260315_()
+- statuts : ferme_261213() / ouvert_260315_()
 - contexte : contrairement aux blogs classiques, les billets sont sans date
 
 ## Criticité
@@ -23,3 +23,6 @@ Visualiser un billet seul et noter l'absence de date.
 
 - rex : simplicité, épure parfois trop importante
 - cause racine : ergonomie
+- Les posts ont des dates dans les liens de navigation : mais uniqument pour des posts multiples dasn une rubrique.
+- incidents liés : le BUG-058 ajoute le comptage à un pot "enfant unique", reste à ajouter la date
+- FIX : ajout de ``modif + " - " +`` dans afficherInfosPost()

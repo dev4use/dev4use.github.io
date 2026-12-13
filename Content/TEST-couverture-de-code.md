@@ -29,7 +29,7 @@ Cela, il faut le dire, quelque part comme dans [la politique de test](TEST-polit
 
 Cela ne veut pas dire que connaître la couverture de code par les tests est inutile.  
 Admettons que moi développeur/testeur je veux bien faire et ai pour objectif de tout tester, du moins ce qui me semble principal.  
-Je peux contrôler si je n'ai rien oublié en faisant une couverture de code. Le rapport me montre que, tiens, j'ai oublié un petit point.  
+Je peux contrôler si je n'ai rien oublié en faisant une couverture de code. Le rapport me montre que, tiens, [j'ai oublié un petit point](./CODE-du-code-vers-le-test.md).  
 
 *Arbitrage à faire :*  
 

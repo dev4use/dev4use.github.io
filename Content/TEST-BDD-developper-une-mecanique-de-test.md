@@ -1,6 +1,6 @@
 # 4/5 : Entre le test et la spécification ?
 
-Finalement, le praticien a tendance à s'y perdre, confronté qu'il est à toutes ces théories et ces pratiques parfois en contradictions entre elles.  
+Finalement, le praticien a tendance à s'y perdre... dans le BDD, confronté qu'il est à toutes ces théories et ces pratiques parfois en contradictions entre elles.  
 L'acteur du processus de test a besoin de repère.
 
 ## Les 3 A

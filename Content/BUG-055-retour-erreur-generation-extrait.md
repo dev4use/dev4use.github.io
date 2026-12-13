@@ -1,6 +1,6 @@
 # BUG-055 des erreurs fatales liées à la génération de l'extrait ne sont pas identifiées comme telles
 
-La raison de l'erreur de génération d'extrait n'est pas explicitement signifiée en console.
+RESOLU La raison de l'erreur de génération d'extrait n'est pas explicitement signifiée en console.RE
 
 ## Historique
 
